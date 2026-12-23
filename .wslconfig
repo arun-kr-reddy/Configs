@@ -1,0 +1,8 @@
+[wsl2]
+memory=4GB                  # limit RAM allocated
+processors=2                # limit num CPU cores
+swap=4GB                    # limit swap space
+
+[experimental]
+autoMemoryReclaim=dropCache # reclaim cached memory
+sparseVhd=true              # linux disk file auto shrinks when files deleted
